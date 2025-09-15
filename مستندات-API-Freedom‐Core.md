@@ -79,6 +79,16 @@ http://localhost:8087/singbox/stop
 http://localhost:8087/kill
 ```
 
+## استفاده از FCORE-WEB
+
+می‌توانید از ابزار [FCORE-WEB](https://freedom-guard.github.io/FCORE-WEB-CLI/) برای تست و مدیریت مسیرهای API استفاده کنید.  
+
+**نکات مهم:**
+- نیازی به نوشتن `http://localhost:8087` نیست.
+- در بخش **Path** فقط مسیر موردنظر را وارد کنید، مثل `/kill` یا `/version`.
+- در بخش **Query args** آرگومان‌ها را به شکل زیر وارد کنید:
+```
+args=arg1&args=arg2&args=arg3
+```
+
 </div>
-میتوانید از FCORE-WEB برای تست api استفاده کنید:
-https://freedom-guard.github.io/FCORE-WEB-CLI/
