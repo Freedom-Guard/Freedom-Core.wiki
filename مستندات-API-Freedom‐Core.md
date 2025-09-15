@@ -81,7 +81,7 @@ http://localhost:8087/kill
 
 ## استفاده از FCORE-WEB
 
-می‌توانید از ابزار [FCORE-WEB](https://freedom-guard.github.io/FCORE-WEB-CLI/) برای تست و مدیریت مسیرهای API استفاده کنید.  
+می‌توانید از ابزار [FCORE-WEB](https://freedom-guard.github.io/FCORE-WEB-CLI/) برای تست و اجرا  API استفاده کنید.  
 
 **نکات مهم:**
 - نیازی به نوشتن `http://localhost:8087` نیست.
